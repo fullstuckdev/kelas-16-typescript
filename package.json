@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "ts": "tsc ./basic-type-guards.ts", 
+    "js": "node ./basic-type-guards.js",
+    "ts2": "tsc ./casting.ts", 
+    "js2": "node ./casting.js",
+    "ts3": "tsc ./predicate-functions.ts",
+    "js3": "node ./predicate-functions.js",
+    "ts4": "tsc ./awaited.ts",
+    "js4": "node ./awaited.js"
+  },
+  "dependencies": {
+    "uuid": "^13.0.0"
+  }
+}
